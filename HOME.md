@@ -17,7 +17,7 @@ Pepper Metrics项目从核心概念上来说，基于Tom Wilkie的[RED](https://
 > - ScheduledRun， 扩展点：pepper metrics core会定时调度，传递所有的Stats，实现插件可以使用Stats当中收集到的性能数据，目前已实现的为scheduled printer组件
 > - Pepper Metrics X， 具体的集成，我们的目标是度量一切，目前计划实现的为：jedis，motan，dubbo，servlet，mybatis等最常用组件
 ## Getting started  
-以Mybatis集成为例，更多其他请参考：[User Guide](User_guide.md#samples)  
+以Mybatis集成为例，更多其他请参考：[User Guide](ZH-User-Guide.md#samples)  
 - 增加maven依赖
 ```xml
 <dependencies>
@@ -86,7 +86,7 @@ app_mapper_concurrent_gauge{class="com/pepper/metrics/sample/mybatis/mapper/Hote
 
 ```
 ### Maven dependency
-以Mybatis为例，更多其他请参考：[User Guide](User_guide.md#samples)  
+以Mybatis为例，更多其他请参考：[User Guide](ZH-User-Guide.md#samples)  
 ```xml
 <dependencies>
     <!-- pepper metrics dependencies -->
@@ -104,11 +104,11 @@ app_mapper_concurrent_gauge{class="com/pepper/metrics/sample/mybatis/mapper/Hote
 </dependencies>
 ```
 ### Next steps  
-- [Pepper Metrics User Guide](User_guide.md)
+- [Pepper Metrics User Guide](ZH-User-Guide.md)
 - [Pepper Metrics Architecture](Architecture.md)
-- [Pepper Metrics ROAD-MAP](Roadmap.md)
-- [Pepper Metrics Development Guide](Dev_Guide.md)
-- [Pepper Metrics Development Plan](Dev_plan.md)
+- [Pepper Metrics ROAD-MAP](ZH-Roadmap.md)
+- [Pepper Metrics Development Guide](ZH-Dev-Guide.md)
+- [Pepper Metrics Development Plan](ZH-Dev-Plan.md)
 
 ## Theory
 - [Dubbo集成原理](./pepper-metrics-integration/pepper-metrics-dubbo/README.md)

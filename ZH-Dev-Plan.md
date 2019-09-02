@@ -1,8 +1,8 @@
 ### Sprint 4 Plan
-- release v1.0.0
-- 开源
-- 发表文章，宣传
-- 推动内部使用
+- release v1.0.10(Done)
+- 开源(Done)
+- 发表文章，宣传(Done)
+- 推动内部使用(Done)
 - 输出文档，Topic：SPI及扩展实现原理
 
 ### Sprint 3 Plan
