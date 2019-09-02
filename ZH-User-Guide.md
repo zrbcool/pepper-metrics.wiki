@@ -326,7 +326,7 @@ public class WebAutoConfig {
 ```
 
 ### motan integration
-sample项目请参考：[motan-sample-jvm](https://github.com/zrbcool/pepper-metrics/blob/master/pepper-metrics-samples/motan-sample-jvm)，[motan-sample-springboot](https://github.com/Lord-X/pepper-metrics/tree/master/pepper-metrics-samples/motan-sample-springboot)
+sample项目请参考：[motan-sample-jvm](https://github.com/zrbcool/pepper-metrics/blob/master/pepper-metrics-samples/motan-sample-jvm)，[motan-sample-springboot](https://github.com/zrbcool/pepper-metrics/blob/master/pepper-metrics-samples/motan-sample-springboot)
 
 在pom中添加依赖：
 
@@ -359,7 +359,7 @@ return config;
 
 
 ### core use case
-一般应用都是直接使用各种开源组件的集成，如果有特殊需要，例如需要有自定义的性能收集或者开发扩展插件时才需要了解core的使用，这里简单介绍，详细了解，请查看各个插件的使用方式，参考链接：[pepper-metrics-integration](../pepper-metrics-integration)
+一般应用都是直接使用各种开源组件的集成，如果有特殊需要，例如需要有自定义的性能收集或者开发扩展插件时才需要了解core的使用，这里简单介绍，详细了解，请查看各个插件的使用方式，参考链接：[pepper-metrics-integration](https://github.com/zrbcool/pepper-metrics/blob/master/pepper-metrics-integration)
 - 性能收集代码使用样例
 ```java
 public class CoreSampleMain {

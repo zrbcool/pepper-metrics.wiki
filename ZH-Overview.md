@@ -5,7 +5,7 @@
 ## Architecture  
 Pepper Metrics项目从核心概念上来说，基于Tom Wilkie的[RED](https://grafana.com/blog/2018/08/02/the-red-method-how-to-instrument-your-services/)理论，即对每个服务
 （这里的服务特指进程中的某种调用，比如调用一次数据库查询）进行RED指标收集，并持久化到数据库，并通过dashboard进行展示，辅助进行性能趋势分析。  
-更多介绍请点击：[Architecture](Architecture)
+更多介绍请点击：[Architecture](ZH-Architecture)
 ### Concept
 ![](http://oss.zrbcool.top/picgo/pepper-metrics-concept.png)
 ### Arch
@@ -105,15 +105,10 @@ app_mapper_concurrent_gauge{class="com/pepper/metrics/sample/mybatis/mapper/Hote
 ```
 ### Next steps  
 - [Pepper Metrics User Guide](ZH-User-Guide)
-- [Pepper Metrics Architecture](Architecture)
+- [Pepper Metrics Architecture](ZH-Architecture)
 - [Pepper Metrics ROAD-MAP](ZH-Roadmap)
 - [Pepper Metrics Development Guide](ZH-Dev-Guide)
 - [Pepper Metrics Development Plan](ZH-Dev-Plan)
-
-## Theory
-- [Dubbo集成原理](./pepper-metrics-integration/pepper-metrics-dubbo/README)
-- [Http-Servlet集成原理](./pepper-metrics-integration/pepper-metrics-servlet/README)
-- [Pepper-Metrics-Printer用户及设计文档](./pepper-metrics-scheduled/pepper-metrics-scheduled-printer/README)
 
 ## Building  
 ```bash
