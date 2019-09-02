@@ -1,5 +1,5 @@
 ## Quick Start  
-以Mybatis集成为例，更多其他请参考：[User Guide](docs/removed2wiki/User_guide.md#samples)  
+以Mybatis集成为例，更多其他请参考：[User Guide](ZH-User-Guide#samples)  
 - 增加maven依赖
 ```xml
 <dependencies>
