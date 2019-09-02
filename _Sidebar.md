@@ -1,6 +1,6 @@
 ### 中文文档
 * [概述](ZH-Overview)
-* [快速入门]()
+* [快速入门](ZH-Quick-Start)
 * [用户指南](ZH-User-Guide)
   - [用户指南](ZH-User-Guide)
   - [Log配置](ZH-User-Guide#log配置)  
