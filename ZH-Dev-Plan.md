@@ -32,4 +32,3 @@
 - 完成jedis的集成(Done)
 - 完成项目整体结构及发布maven仓库的各项准备(Undone)
 - 完成printer框架的搭建及jedisPrinter的实现(Done)
-  

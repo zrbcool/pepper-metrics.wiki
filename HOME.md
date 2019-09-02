@@ -8,6 +8,7 @@
 * [用户指南](ZH-User-Guide)
 * [架构设计](ZH-Architecture)
 * [开发指南](ZH-Dev-Guide)
+  * [开发手册](ZH-Dev-Guide)
   * [Dubbo集成原理](https://github.com/zrbcool/pepper-metrics/tree/master/pepper-metrics-integration/pepper-metrics-dubbo)
   * [Motan集成原理](https://github.com/zrbcool/pepper-metrics/tree/master/pepper-metrics-integration/pepper-metrics-motan)
   * [Jedis集成原理](https://github.com/zrbcool/pepper-metrics/tree/master/pepper-metrics-integration/pepper-metrics-jedis)
