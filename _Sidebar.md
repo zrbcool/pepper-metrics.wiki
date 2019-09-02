@@ -4,5 +4,6 @@
 * [用户指南](User_guide)
 * [架构设计](Architecture)
 * [开发指南](Dev_Guide)
+  * [Dubbo集成原理](./pepper-metrics-integration/pepper-metrics-dubbo/README.md)
 * [开发计划](Dev_plan)
 * [Roadmap](Roadmap)

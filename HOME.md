@@ -5,7 +5,7 @@
 ## Architecture  
 Pepper Metrics项目从核心概念上来说，基于Tom Wilkie的[RED](https://grafana.com/blog/2018/08/02/the-red-method-how-to-instrument-your-services/)理论，即对每个服务
 （这里的服务特指进程中的某种调用，比如调用一次数据库查询）进行RED指标收集，并持久化到数据库，并通过dashboard进行展示，辅助进行性能趋势分析。  
-更多介绍请点击：[Architecture](./docs/Architecture.md)
+更多介绍请点击：[Architecture](Architecture.md)
 ### Concept
 ![](http://oss.zrbcool.top/picgo/pepper-metrics-concept.png)
 ### Arch
@@ -17,7 +17,7 @@ Pepper Metrics项目从核心概念上来说，基于Tom Wilkie的[RED](https://
 > - ScheduledRun， 扩展点：pepper metrics core会定时调度，传递所有的Stats，实现插件可以使用Stats当中收集到的性能数据，目前已实现的为scheduled printer组件
 > - Pepper Metrics X， 具体的集成，我们的目标是度量一切，目前计划实现的为：jedis，motan，dubbo，servlet，mybatis等最常用组件
 ## Getting started  
-以Mybatis集成为例，更多其他请参考：[User Guide](./docs/User_guide.md#samples)  
+以Mybatis集成为例，更多其他请参考：[User Guide](User_guide.md#samples)  
 - 增加maven依赖
 ```xml
 <dependencies>
@@ -86,7 +86,7 @@ app_mapper_concurrent_gauge{class="com/pepper/metrics/sample/mybatis/mapper/Hote
 
 ```
 ### Maven dependency
-以Mybatis为例，更多其他请参考：[User Guide](./docs/User_guide.md#samples)  
+以Mybatis为例，更多其他请参考：[User Guide](User_guide.md#samples)  
 ```xml
 <dependencies>
     <!-- pepper metrics dependencies -->
@@ -104,11 +104,11 @@ app_mapper_concurrent_gauge{class="com/pepper/metrics/sample/mybatis/mapper/Hote
 </dependencies>
 ```
 ### Next steps  
-- [Pepper Metrics User Guide](./docs/User_guide.md)
-- [Pepper Metrics Architecture](./docs/Architecture.md)
-- [Pepper Metrics ROAD-MAP](./docs/Roadmap.md)
-- [Pepper Metrics Development Guide](./docs/Dev_Guide.md)
-- [Pepper Metrics Development Plan](./docs/Dev_plan.md)
+- [Pepper Metrics User Guide](User_guide.md)
+- [Pepper Metrics Architecture](Architecture.md)
+- [Pepper Metrics ROAD-MAP](Roadmap.md)
+- [Pepper Metrics Development Guide](Dev_Guide.md)
+- [Pepper Metrics Development Plan](Dev_plan.md)
 
 ## Theory
 - [Dubbo集成原理](./pepper-metrics-integration/pepper-metrics-dubbo/README.md)
