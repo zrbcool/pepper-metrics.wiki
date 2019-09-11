@@ -9,6 +9,7 @@
   - [Motan集成](ZH-User-Guide#motan-integration)
   - [Http / Servlet集成](ZH-User-Guide#http-integration)
   - [Dubbo集成](ZH-User-Guide#dubbo-integration)
+  - [Druid集成](ZH-User-Guide#druid-integration)
 * [架构设计](ZH-Architecture)
 * [开发指南](ZH-Dev-Guide)
   * [开发指南](ZH-Dev-Guide)
