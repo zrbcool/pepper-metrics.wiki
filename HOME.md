@@ -2,10 +2,10 @@
 请参考独立项目：  
 [https://github.com/zrbcool/pepper-metrics-demo](https://github.com/zrbcool/pepper-metrics-demo)
 ## Support Us
-如果项目对你有帮助，请狠击右上角那个叫star的按钮，如下图：  
+如果项目对你有帮助，请狠击右上角那个叫**Star**的按钮，如下图：  
 ![](http://oss.zrbcool.top/picgo/give-us-star.png)  
   
-或者觉得我们有很多不足，请狠击Issues然后留下你的问题，我们会第一时间回复
+或者觉得我们有很多不足，请狠击**Issues**然后留下你的问题，我们会第一时间回复
 ## 文档索引
 ### 中文文档
 * [概述](ZH-Overview)
