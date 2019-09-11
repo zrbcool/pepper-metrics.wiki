@@ -359,7 +359,7 @@ return config;
 
 ### druid integration
 
-sample项目请参考：[druid-sample-spring](../../pepper-metrics-samples/druid-sample-spring)
+sample项目请参考：[druid-sample-spring](https://github.com/zrbcool/pepper-metrics/tree/master/pepper-metrics-samples/druid-sample-spring)
 
 在pom中添加依赖：
 
