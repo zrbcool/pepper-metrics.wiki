@@ -18,7 +18,7 @@ cd pepper-metrics/pepper-metrics-samples
 - [Motan](ZH-User-Guide#motan-integration)
 - [Http / Servlet](ZH-User-Guide#http-integration)
 - [Dubbo](ZH-User-Guide#dubbo-integration)
-
+- [Druid](ZH-User-Guide#druid-integration)
 
 
 core使用及插件开发基础：
